@@ -1,6 +1,6 @@
 # Kuuli-veebileht
 
-[link](https://kodu.ut.ee/~parasin/Kuuli-veebileht/)
+[link](https://kodu.ut.ee/~katlerova/Kuuli-veebileht/)
 
 Selle veebilehe eesmärk on aidata sul leida just sulle sobivaim meeskonnasport Eestis — olgu selleks jalgpall, võrkpall või korvpall.
 
