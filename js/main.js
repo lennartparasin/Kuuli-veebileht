@@ -1,9 +1,10 @@
 /* ==========================================================
-   main.js – saidi JavaScript
-   Mida see fail teeb:
-   1. Seab logosse spordile vastava emoji
-   2. Lisab elementidele ilmumisanimatsiooni kerimisel
-   3. Avab galerii pildid suurelt (lightbox)
+    Autor - Anna Katlerova
+    main.js - saidi JavaScript
+    Mida see fail teeb:
+    1. Seab logosse spordile vastava emoji
+    2. Lisab elementidele ilmumisanimatsiooni kerimisel
+    3. Avab galerii pildid suurelt (lightbox)
    ========================================================== */
 
 /* Kogu kood on mähitud "kohe käivituvasse funktsiooni" (IIFE):  (() => { ... })();
